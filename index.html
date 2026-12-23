@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mend Ticket | Plan a repair café visit</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><h1>Mend Ticket</h1><p>Work out what to ask before taking a broken item to a repair café.</p></header>
+<form>
+<label for="category">What would you like to bring?</label>
+<select id="category" name="category"><option value="clothing">Clothing</option><option value="appliance">Appliance</option><option value="other">Another item</option></select>
+<fieldset><legend>Can you carry it to the event yourself?</legend>
+<label><input type="radio" name="carry" value="yes" required> Yes</label>
+<label><input type="radio" name="carry" value="no"> No or unsure</label></fieldset>
+<button>Make my visit ticket</button></form>
+<section id="ticket" hidden tabindex="-1" aria-labelledby="next"><p class="item"></p><h2 id="next"></h2><ol></ol>
+<a href="https://www.repaircafe.org/en/visit/">Find a local repair café</a></section>
+<details><summary>What informed this concept?</summary><p>The Repair Café Foundation lists many types of item and suggests checking local volunteer availability. Its directory helps visitors find an event. This prototype explores whether a short question list could help visitors use those resources.</p>
+<p>Evidence comes from public documents. Visitor demand, local acceptance and repair outcomes are unverified. Your choices stay on this page until you reload. Generating a ticket makes no booking.</p>
+<a href="https://www.repaircafe.org/en/faq/">Read the Foundation's visitor FAQ</a></details>
+</main><script type="module" src="./app.mjs"></script></body></html>
