@@ -20,3 +20,13 @@ li { padding-bottom: .45rem; }
 a { color: #0f385c; }
 details { margin-top: 1.5rem; }
 summary { cursor: pointer; }
+
+
+/* Add a print layout for the completed repair visit ticket */
+#ticket li{margin-bottom:.85rem}fieldset label{cursor:pointer;padding:.4rem}#ticket button{margin-block:1rem}@media print{body,main,#ticket{background:white;color:black;margin:0;box-shadow:none}main>*:not(#ticket),#ticket button,header,details,form{display:none!important}#ticket{break-inside:avoid;border:1px solid #555;padding:1.4rem}}
+:where(h1,h2,h3){text-wrap:balance}
+:where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+:where(button,select,summary){cursor:pointer}
+:where(button:disabled,select:disabled){cursor:default}
+@media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}

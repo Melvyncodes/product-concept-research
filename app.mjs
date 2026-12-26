@@ -19,3 +19,9 @@ function showTicket(event) {
 }
 form.addEventListener("submit", showTicket);
 form.addEventListener("input", () => { result.hidden = true; });
+
+const printTicket=document.createElement('button');
+printTicket.type='button';
+printTicket.textContent='Print ticket / Save PDF';
+printTicket.onclick=()=>window.print();
+result.append(printTicket);
